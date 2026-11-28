@@ -1,0 +1,293 @@
+# collections.txt
+#
+# Format:
+#   [Collection Name]
+#   summary: Tagline here.\n\nSummary text here.     (\n makes a line break)
+#   Movie Title (Year)
+#   Movie Title (Year)
+#
+# - Lines starting with # are ignored.
+# - Years can be off by one from Plex's metadata; titles are matched loosely.
+# - A collection with a summary but NO titles is "summary-only": the script
+#   sets the summary but never adds or removes movies, so the collections you
+#   built by hand stay exactly as you made them. The name must match exactly.
+# - Add a movie to any collection by adding a line, then re-run the script.
+
+
+# ======================= ALREADY BUILT (summary only) =======================
+
+[Anxiety Inducing]
+summary: Unclench your jaw. Oh, you can't? Okay.\n\nFilms that put your nervous system through a stress test. Bad decisions pile up, exits disappear, and the tension never lets go. Not recommended before a big day.
+
+[Chemical Descent]
+summary: It always starts as a good time.\n\nHighs, lows, and the long fall in between. From glamorous rise-and-fall stories to the ones that just fall. A reminder of why you don't need to try it yourself.
+
+[Fever Dream]
+summary: Don't try to understand it. It won't help.\n\nMovies where reality slips, time folds, and nobody explains anything. Best watched late at night, with no plans the next morning, and ready to start a conversation with "wait, what happened?"
+
+[Watch Once, Never Again]
+summary: You'll finish it. You won't recommend it.\n\nThe films you'll be glad you saw and sorry you did, in equal measure. Extreme, brutal, and unforgettable in ways you may not want. Proceed with caution, and don't pick this one for movie night with friends.
+
+
+# ============================ TO BE CREATED ================================
+
+[Nightmare Inducing]
+summary: Sleep with the lights on.\n\nMovies that crawl under your skin and stay there. Dread, demons, and images that return at 3 a.m. Watch in daylight if you want to sleep that night.
+Hereditary (2018)
+Eraserhead (1977)
+Possession (1981)
+Suspiria (1977)
+Come and See (1985)
+Jacob's Ladder (1990)
+Hour of the Wolf (1968)
+The Exorcist (1973)
+Rosemary's Baby (1968)
+Saint Maud (2019)
+It Follows (2014)
+Videodrome (1983)
+Inland Empire (2006)
+
+[Everyone's In On It]
+summary: You're not paranoid. They're all in on it.\n\nCults, conspiracies, and perfectly pleasant towns that are definitely hiding something. If everyone is being too nice, run.
+The Truman Show (1998)
+The Game (1997)
+They Live (1988)
+The Stepford Wives (1975)
+Get Out (2017)
+Companion (2025)
+Sorry to Bother You (2018)
+The Wicker Man (1973)
+Midsommar (2019)
+Rosemary's Baby (1968)
+Hot Fuzz (2007)
+Bugonia (2025)
+
+[Found Footage & Grainy Tapes]
+summary: Someone found the tape.\n\nShaky cameras, bad lighting, and the creeping feeling that this really happened. Best watched with the lights off and the volume up.
+The Blair Witch Project (1999)
+Paranormal Activity (2007)
+Paranormal Activity 2 (2010)
+Paranormal Activity 3 (2011)
+Paranormal Activity 4 (2012)
+Paranormal Activity - Next of Kin (2021)
+V.H.S. (2012)
+Cannibal Holocaust (1980)
+Late Night With the Devil (2023)
+Chronicle (2012)
+Hardcore Henry (2015)
+
+[Time Loops & Broken Reality]
+summary: Wait, which timeline is this?\n\nPuzzle boxes, time loops, and worlds that don't add up. Bring a notebook, and be ready to rewatch.
+Primer (2004)
+Coherence (2013)
+Memento (2000)
+Inception (2010)
+Triangle (2009)
+Looper (2012)
+Twelve Monkeys (1995)
+The Thirteenth Floor (1999)
+Dark City (1998)
+Mr. Nobody (2009)
+Run Lola Run (1998)
+Eternal Sunshine of the Spotless Mind (2004)
+Omni Loop (2024)
+Vanilla Sky (2001)
+
+[Neon & Rain]
+summary: Everything's prettier when it's miserable.\n\nRain-soaked streets, glowing signs, and lonely people in beautiful cities. Pure atmosphere, with the story as an excuse.
+Blade Runner (1982)
+Blade Runner 2049 (2017)
+Drive (2011)
+Fallen Angels (1995)
+Chungking Express (1994)
+2046 (2004)
+In the Mood for Love (2000)
+Enter the Void (2010)
+Strange Days (1995)
+Sin City (2005)
+Suspiria (2018)
+
+[Spiraling]
+summary: It starts with a bad day. It doesn't end there.\n\nCharacters watching their own lives come apart in real time, and sometimes dragging us along.
+Taxi Driver (1976)
+Falling Down (1993)
+Joker (2019)
+Raging Bull (1980)
+The Machinist (2004)
+American Psycho (2000)
+You Were Never Really Here (2017)
+The King of Comedy (1982)
+Dead Ringers (1988)
+Black Swan (2010)
+
+[Love Is a Hostage Situation]
+summary: Nobody said it would be healthy.\n\nObsession, manipulation, and relationships where someone isn't getting out the same. Not a date night selection.
+Possession (1981)
+Bitter Moon (1992)
+Secretary (2002)
+Crimes of Passion (1984)
+The War of the Roses (1989)
+Gaslight (1944)
+Revolutionary Road (2008)
+Babygirl (2024)
+Die My Love (2025)
+A Woman Under the Influence (1974)
+Eyes Wide Shut (1999)
+Fair Play (2023)
+
+[Gambling, Greed & Bad Bets]
+summary: The house always wins. Eventually.\n\nHustlers, gamblers, and traders who bet everything and learn what it costs. Great suits, terrible decisions.
+Uncut Gems (2019)
+Rounders (1998)
+Hard Eight (1996)
+Casino (1995)
+Boiler Room (2000)
+The Wolf of Wall Street (2013)
+The Hustler (1961)
+The Color of Money (1986)
+Glengarry Glen Ross (1992)
+The Big Short (2015)
+Croupier (1998)
+There Will Be Blood (2007)
+
+[Teen Movies With Teeth]
+summary: High school is hell. Literally, sometimes.\n\nTeen stories that skip the prom and go straight to the dark parts: cruelty, grief, violence, and loss of innocence.
+Heathers (1988)
+Kids (1995)
+Bully (2001)
+Elephant (2003)
+Mysterious Skin (2004)
+Paranoid Park (2007)
+Battle Royale (2000)
+Heavenly Creatures (1994)
+Brick (2006)
+Cherry Falls (2000)
+Jennifer's Body (2009)
+Mid90s (2018)
+
+[Hollywood Eats Its Own]
+summary: Dreams are made here. So are nightmares.\n\nMovies about the film industry that love it and loathe it in equal measure: fame, ambition, and the people it chews up.
+Sunset Boulevard (1950)
+Mulholland Drive (2001)
+Babylon (2022)
+Once Upon a Time... in Hollywood (2019)
+The Player (1992)
+Mank (2020)
+Adaptation. (2002)
+Body Double (1984)
+Citizen Kane (1941)
+Videoheaven (2025)
+Opening Night (1977)
+
+[Society's Fine, Actually]
+summary: Nothing to see here. Please keep consuming.\n\nDystopias and satires that look more like the news every year. Funny until it isn't.
+Network (1976)
+Idiocracy (2006)
+RoboCop (1987)
+Starship Troopers (1997)
+Brazil (1985)
+They Live (1988)
+The Running Man (1987)
+Soylent Green (1973)
+A Clockwork Orange (1971)
+Dr. Strangelove (1964)
+V for Vendetta (2005)
+The Long Walk (2025)
+
+[Funny But Wrong]
+summary: Laugh now. Feel weird later.\n\nDark comedies where the jokes land and then you wonder why you were laughing. Awkward, wicked, and very quotable.
+Fargo (1996)
+In Bruges (2008)
+After Hours (1985)
+Heathers (1988)
+Being John Malkovich (1999)
+The Big Lebowski (1998)
+Kinds of Kindness (2024)
+Dr. Strangelove (1964)
+Jojo Rabbit (2019)
+Dream Scenario (2023)
+
+[Emotional Damage]
+summary: Bring tissues. And maybe a friend.\n\nDrama that goes for the heart and doesn't miss. Quiet, devastating, and sometimes weirdly healing.
+Oslo, August 31st (2011)
+The Iron Claw (2023)
+Beautiful Boy (2018)
+Fruitvale Station (2013)
+Sound of Metal (2020)
+A Real Pain (2024)
+Another Round (2020)
+Sentimental Value (2025)
+The Worst Person in the World (2021)
+After Life (1998)
+Her (2013)
+
+[Biblical Epics]
+summary: In the beginning, there were long runtimes.\n\nSwords, sandals, and scripture, from Hollywood spectacles to 1990s TV miniseries. Epic scale, sincere faith, and a surprising number of dramatic beards.
+Abraham (1993)
+Jacob (1994)
+Joseph (1995)
+Moses (1995)
+Solomon (1997)
+Jeremiah (1998)
+David (1997)
+Genesis (1994)
+Samson and Delilah (1996)
+Jesus (1999)
+Jesus of Nazareth (1977)
+Paul the Apostle (2000)
+Miracle Maker (2000)
+The Ten Commandments (1956)
+Ben-Hur (1959)
+The Robe (1953)
+The Passion of the Christ (2004)
+The Last Temptation of Christ (1988)
+The Prince of Egypt (1998)
+
+[Male Manipulator Starter Pack]
+summary: If he says this is his favorite movie, you've been warned.\n\nThe canon of films that certain men treat as a personality. Great movies, honestly. Just be careful who's quoting them at you.
+Fight Club (1999)
+American Psycho (2000)
+Pulp Fiction (1994)
+The Godfather (1972)
+The Godfather Part II (1974)
+The Godfather Part III (1990)
+Goodfellas (1990)
+Scarface (1983)
+The Wolf of Wall Street (2013)
+Nightcrawler (2014)
+Taxi Driver (1976)
+Joker (2019)
+500 Days of Summer (2009)
+Le Samourai (1967)
+No Country for Old Men (2007)
+Whiplash (2014)
+Heat (1995)
+Se7en (1995)
+Natural Born Killers (1994)
+True Romance (1993)
+From Dusk Till Dawn (1996)
+Casino (1995)
+The Shawshank Redemption (1994)
+The King of Comedy (1982)
+La Haine (1995)
+Blade Runner (1982)
+Mean Streets (1973)
+A Clockwork Orange (1971)
+Marty Supreme (2025)
+Uncut Gems (2019)
+One Flew Over the Cuckoo's Nest (1975)
+Enter the Void (2010)
+Sin City (2005)
+Training Day (2001)
+Birdman (2014)
+Falling Down (1993)
+Scott Pilgrim vs. the World (2010)
+There Will Be Blood (2007)
+Leon The Professional (1994)
+Blade Runner 2049 (2017)
+Baby Driver (2017)
+Full Metal Jacket (1987)
+The Dark Knight (2008)
+Superbad (2007)
+Memento (2000)
+American Beauty (1999)
