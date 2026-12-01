@@ -1,0 +1,16 @@
+# Never commit secrets or a filled-in config.
+.env
+*.env
+!.env.example
+config.yml
+
+# Kometa run output, if you ever copy it here.
+logs/
+*.log
+*.cache
+config.cache
+overlays/
+assets/
+
+# macOS
+.DS_Store

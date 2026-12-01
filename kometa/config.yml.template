@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/kometa-team/kometa/nightly/json-schema/config-schema.json
+#
+# Kometa config for the "daniel's movies" library.
+#
+# How to use:
+#   1. Copy this file to ~/Kometa/config/config.yml
+#   2. Copy .env.example to ~/Kometa/config/.env and fill in the three values
+#   3. Run from ~/Kometa:  uv run python kometa.py -r
+#
+# This file has no secrets. <<plexip>>, <<plextoken>> and <<tmdbkey>> are filled
+# in at runtime from KOMETA_PLEXIP, KOMETA_PLEXTOKEN and KOMETA_TMDBKEY.
+# Written against Kometa 2.5.5.
+
+plex:
+  url: http://<<plexip>>:32400
+  token: <<plextoken>>
+  timeout: 60
+  db_cache: 40
+  clean_bundles: false   # keep these three off: the NAS should do its own housekeeping
+  empty_trash: false
+  optimize: false
+  verify_ssl: true
+
+tmdb:
+  apikey: <<tmdbkey>>
+  language: en
+  cache_expiration: 60
+
+libraries:
+  "daniel's movies":     # must match the Plex library name exactly (quoted because of the ')
+
+    # Flip to true and run once to strip every Kometa overlay and restore the
+    # original posters (from ~/Kometa/config/overlays/). Set it back to false after.
+    remove_overlays: false
+
+    # No "Seasonal Collections" / divider collections in the library.
+    template_variables:
+      use_separator: false
+
+    # ---------------------------------------------------------------- overlays
+    overlay_files:
+
+      # 4K / 1080p / 720p badge, plus HDR and Dolby Vision variants. Top left.
+      # Edition badges (Director's Cut, etc.) come from Plex's Edition field;
+      # set use_edition: false to hide them.
+      - default: resolution
+        template_variables:
+          use_edition: true
+
+      # Rating badges. These sources are FETCHED by Kometa at overlay time, so no
+      # operation writes into Plex's rating fields, and your own star ratings
+      # (Plex's "user" slot) are never read or touched.
+      # rating1/2/3 here are just the three badge positions on the poster.
+      - default: ratings
+        template_variables:
+          rating1: imdb
+          rating1_image: imdb
+          rating2: tmdb
+          rating2_image: tmdb
+          rating3: plex_tomatoes          # Rotten Tomatoes score Plex already has; no extra key.
+          rating3_image: rt_tomato        # Movies without one just show two badges.
+          horizontal_position: left
+
+      # Corner ribbon for IMDb Top 250, Oscar winners, RT Certified Fresh, etc.
+      # Bottom right, so it doesn't collide with the ratings on the left.
+      - default: ribbon
+
+      # Small badge for movies with an after-/during-credits scene (TMDb keywords).
+      - default: mediastinger
+
+    # ------------------------------------------------------------- collections
+    # Kometa only edits collections it creates. Your hand-built ones (Nightmare
+    # Inducing, Chemical Descent, ...) don't carry the "Kometa" label and aren't in
+    # this file, so they're left alone. See the README before adding operations.
+    collection_files:
+
+      # Christmas, Halloween, Valentine's, ... Each one shows up only during its
+      # date window and is removed afterwards, so they don't pile up.
+      # Turn off any you don't want with use_<key>: false.
+      - default: seasonal
+        # template_variables:
+        #   use_independence: false
+
+      # Franchise collections built from TMDb collections (min. 2 movies owned).
+      # Turn off Plex's own automatic collections first (see README).
+      - default: franchise
+
+    # ------------------------------------------------------------- operations
+    # None. Not needed for the fetched rating sources above.
+    #
+    # Alternative: if you'd rather have the badges read Plex's critic/audience
+    # fields, swap rating1/rating2 above to "critic" / "audience" and uncomment
+    # this. NEVER add a "user" entry, or your own star ratings get overwritten.
+    #
+    # operations:
+    #   mass_metadata_update:
+    #     ratings:
+    #       critic: imdb
+    #       audience: tmdb
+
+settings:
+  run_order:
+  - operations
+  - metadata
+  - collections
+  - overlays
+  cache: true
+  cache_expiration: 60
+  asset_directory:
+  - config/assets
+  sync_mode: append
+  minimum_items: 1
+  delete_below_minimum: true      # only applies to Kometa's own collections
+  delete_not_scheduled: false
+  show_unmanaged: true            # log lists your hand-built collections as "unmanaged", which is fine
+  show_missing: false             # keep logs short; franchise would list every movie you don't own
+  save_report: false
+  verify_ssl: true
+  overlay_artwork_filetype: webp_lossy
+  overlay_artwork_quality: 90
