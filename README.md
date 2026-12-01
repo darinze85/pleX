@@ -7,6 +7,7 @@ Notes, scripts, and configs for running Plex Media Server at home and getting mo
 | Project | What it does | Folder |
 | --- | --- | --- |
 | **Building Auto Collections on Plex** | Builds themed Plex collections (and their summaries) from a plain-text file, instead of tagging movies by hand. | [`auto-collections/`](auto-collections/) |
+| **Kometa: Overlays and Default Collections** | Runs Kometa from a Mac to add resolution, rating, ribbon and post-credits overlays plus seasonal and franchise collections, leaving hand-built collections alone. | [`kometa/`](kometa/) |
 
 More projects will be added here as they come together.
 
@@ -15,10 +16,15 @@ More projects will be added here as they come together.
 ```text
 pleX/
 ├── README.md                  <- you are here
-└── auto-collections/
-    ├── README.md              <- setup, usage, troubleshooting
-    ├── build_collections.py   <- the script
-    └── collections.txt        <- the collections it builds
+├── auto-collections/
+│   ├── README.md              <- setup, usage, troubleshooting
+│   ├── build_collections.py   <- the script
+│   └── collections.txt        <- the collections it builds
+└── kometa/
+    ├── README.md              <- install, first run, undo, troubleshooting
+    ├── config.yml.template    <- Kometa config, placeholders only
+    ├── .env.example           <- the secrets it needs (copy, never commit)
+    └── .gitignore
 ```
 
 ## Getting started
@@ -49,7 +55,7 @@ PowerShell is optional. If you'd rather use it, [`auto-collections/README.md`](a
 
 ## Security
 
-- **Never commit your Plex token.** Scripts here read it from an environment variable (`PLEX_TOKEN`), not from a file.
+- **Never commit your Plex token.** Scripts here read it from an environment variable (`PLEX_TOKEN`), not from a file. The Kometa config reads it (and the TMDb key) from an untracked `.env` file.
 - If a token leaks (in a commit, a screenshot, or a chat), go to your Plex account and use **Sign out of all devices** to issue new ones.
 - Scripts default to a **dry run** where possible, so you can see what would change before anything does.
 
